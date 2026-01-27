@@ -3,8 +3,10 @@
 	"version": "1.0.0",
 	"description": "Backend для проекта million-sorting",
 	"main": "dist/index.js",
+	"type": "module",
+	"module": "NodeNext",
 	"scripts": {
-		"dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+		"dev": "tsx watch src/index.ts",
 		"build": "tsc",
 		"start": "node dist/index.js",
 		"lint": "eslint src --ext .ts",
@@ -18,18 +20,24 @@
 	"author": "Danil Belous",
 	"license": "MIT",
 	"dependencies": {
-		"express": "^4.18.2",
 		"cors": "^2.8.5",
-		"dotenv": "^16.3.1"
+		"dotenv": "^16.3.1",
+		"express": "^4.18.2",
+		"socket.io": "^4.8.1",
+		"swagger-jsdoc": "^6.2.8",
+		"swagger-ui-express": "^5.0.1",
+		"zod": "^4.2.0"
 	},
 	"devDependencies": {
-		"@types/express": "^4.17.21",
 		"@types/cors": "^2.8.17",
+		"@types/express": "^4.17.21",
 		"@types/node": "^20.10.5",
+		"@types/swagger-jsdoc": "^6.0.4",
+		"@types/swagger-ui-express": "^4.1.8",
 		"@typescript-eslint/eslint-plugin": "^6.15.0",
 		"@typescript-eslint/parser": "^6.15.0",
 		"eslint": "^8.56.0",
-		"ts-node-dev": "^2.0.0",
+		"tsx": "^4.21.0",
 		"typescript": "^5.3.3"
 	}
 }
